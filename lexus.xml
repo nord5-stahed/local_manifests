@@ -6,22 +6,27 @@
     <project name="device_oneplus_lexus"
              path="device/oneplus/lexus"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
 
     <project name="device_oneplus_sm8650-common"
              path="device/oneplus/sm8650-common"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
 
-    <project name="proprietary_vendor_oneplus_lexus"
+    <project name="vendor_oneplus_lexus"
              path="vendor/oneplus/lexus"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
 
     <project name="vendor_oneplus_sm8650-common"
              path="vendor/oneplus/sm8650-common"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
+
+    <project name="vendor_oplus_camera"
+             path="vendor/oplus/camera"
+             remote="nord5-stahed"
+             revision="derp17" />
 
     <project name="vendor_oneplus_dolby"
              path="vendor/oneplus/dolby"
@@ -31,30 +36,30 @@
     <project name="vendor_oneplus_ir"
              path="vendor/oneplus/ir"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
 
     <project name="kernel_oneplus_sm8650"
              path="kernel/oneplus/sm8650"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="derp17-susfs240" />
 
     <project name="kernel_oneplus_sm8650-devicetrees"
              path="kernel/oneplus/sm8650-devicetrees"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="derp17" />
 
     <project name="kernel_oneplus_sm8650-modules"
              path="kernel/oneplus/sm8650-modules"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="derp17" />
 
     <project name="hardware_oplus"
              path="hardware/oplus"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
 
     <project name="packages_apps_LunarisDolby"
              path="packages/apps/LunarisDolby"
              remote="nord5-stahed"
-             revision="inf" />
+             revision="inf-cam" />
 </manifest>
